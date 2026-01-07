@@ -1,0 +1,160 @@
+# Node
+node_modules/
+.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build
+/dist
+/build
+/.next
+/.vercel
+
+# Logs
+logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Coverage
+coverage/
+
+# Misc
+*.swp
+*.bak
+*.tmp
+
+# Frontend
+client/node_modules/
+client/dist/
+
+# Backend
+backend/node_modules/
+backend/dist/
+backend/.env
+backend/uploads/
+
+##################################
+# OS / Editor
+##################################
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+.vscode/
+.idea/
+
+##################################
+# Python
+##################################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+##################################
+# Python Virtual Environments (IMPORTANT)
+##################################
+venv/
+.venv/
+env/
+ENV/
+ml/venv/
+ml/venv2/
+ml/**/venv*/
+ml/**/.venv*/
+
+##################################
+# Python ML Artifacts
+##################################
+*.pth
+*.pt
+*.onnx
+*.ckpt
+checkpoints/
+models/checkpoints/
+logs/
+ml/logs/
+
+##################################
+# Node.js
+##################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+##################################
+# React / Frontend
+##################################
+build/
+dist/
+.cache/
+.next/
+out/
+
+##################################
+# Environment / Secrets
+##################################
+.env
+.env.*
+*.key
+*.pem
+config/secrets.*
+config/*.local.*
+
+##################################
+# Uploads / Generated Data
+##################################
+uploads/
+results/
+outputs/
+reports/
+visualizations/
+data/
+database/
+*.db
+*.sqlite
+*.sqlite3
+
+##################################
+# Images (generated / outputs only)
+##################################
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tiff
+
+##################################
+# Logs
+##################################
+*.log
+
+##################################
+# Tests / Experiments / Notebooks
+##################################
+tests/
+test/
+experiments/
+notebooks/
+*.ipynb
+
+##################################
+# Coverage / Temp
+##################################
+coverage/
+tmp/
+.cache-loader/
